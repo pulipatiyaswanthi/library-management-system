@@ -1,4 +1,20 @@
 {
+<<<<<<< HEAD
+  "name": "library-backend",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.4"
+  }
+}
+=======
   "name": "Frontend",
   "private": true,
   "version": "0.0.0",
@@ -25,3 +41,4 @@
     "vite": "^8.4.0"
   }
 }
+>>>>>>> 231271b172f58b628de6038c07437efbd432420d
